@@ -2,5 +2,5 @@
 
 ## TabbedTables_JFX
 
-![](java/tree/master/Images/TabbedTabledJFX/About_MACOS.png)
+![](tree/master/Images/TabbedTabledJFX/About_MACOS.png)
 
